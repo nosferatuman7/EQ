@@ -1,0 +1,6 @@
+cambios realizados:
+* se agrego la funcion de poder analizar mas de una reaccion quimica a la vez.
+* crear gramatica de balanceo quimico
+
+cambios a realizar: 
+* manejo de errores

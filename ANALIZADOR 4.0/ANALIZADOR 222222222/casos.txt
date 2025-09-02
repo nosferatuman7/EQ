@@ -1,0 +1,9 @@
+reaccion: 2H2 + 2H2 = 2H2 + 2H2
+reaccion: 2H2 + 2O2 = 2He2
+reaccion: 2Cl2 + 2O3 = 2He2
+reaccion: 2Cl2 + 2O3 = 2He2 + 2O3 + 2O3
+
+balancear 2H2 + 2H2 = 2H2 + 2H2
+reaccion: 2H2 + 2O2 = 2He2
+
+estequiometria : (reaccion: 2H2 + 2O2 = 2He2)
